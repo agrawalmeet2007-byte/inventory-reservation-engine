@@ -8,6 +8,7 @@ If two tills ask for the last carton of milk, only one order can have it. A till
 | --- | --- | --- |
 | stock | Store, SKU | Opening quantity and units still on the shelf, including units on hold. |
 | orders | Store, order ID | The original basket and hold duration, decision, deadline, and any rejection reason. |
+| decision_clock | One row | Latest time used for a stock decision. A clock correction cannot revive a hold after another order takes its stock. |
 | hold_lines | Store, order ID, SKU | The quantities granted to an accepted order. These stay as a record after checkout or expiry. |
 
 Available units are the shelf count minus the quantities in live holds. A hold is live while its state is `held` and its deadline is later than the current time. Calculating availability from those rows means an expiry worker can run twice without adding stock twice.
