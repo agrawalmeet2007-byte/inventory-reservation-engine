@@ -4,6 +4,8 @@ Two tills can see the same last carton of milk. This module gives one order the 
 
 The code uses Python and a single SQLite file. Each store has its own stock. The short [design note](DESIGN.md) explains the tables, the write lock and what happens when checkout meets an expiry deadline.
 
+[Illustrated project review (PDF)](docs/project-review.pdf) · [Passing test report](docs/passing-tests.png)
+
 ## Run it locally
 
 Use Python 3.11 or later with its standard SQLite module. The engine and tests use only the standard library. Open a terminal in the project directory. On Windows, you can use `py` in place of `python3`.
